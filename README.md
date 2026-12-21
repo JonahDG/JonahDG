@@ -6,6 +6,6 @@
 <img src="https://github-stats-extended.vercel.app/api?username=JonahDG&rank_icon=percentile&show_icons=true&include_all_commits=true&theme=vision-friendly-dark" alt="GitHub Stats" />
 </a>
 
-<img src="./bio.svg" alt="About Me" width="100%" height="250" />
+<img src="./bio.svg" alt="About Me" width="100%" />
 
 </div>

@@ -13,8 +13,13 @@
 I (He/They) am a PhD student in at **Macquarie University** working on high-angular resolution imaging using deep learning for protoplanetary disks with [Benjamin Pope](https://github.com/benjaminpope).
 Previously I worked with [David W. Hogg](https://github.com/davidwhogg) and [Adrian Price-Whelan](https://github.com/adrn) at NYU and the Flatiron Institute on stellar variability.
 
-#### $\color{#ffb000}{\textsf{Contact:}}$
+### $\color{#ffb000}{\textsf{Contact:}}$
 - 📧 [jonah.goldfine@mq.edu.au](mailto:jonah.goldfine@mq.edu.au)
 - 🦋 [Bluesky](https://bsky.app/profile/astrojonah.bsky.social)
 - 💼 [LinkedIn](https://www.linkedin.com/in/jonahgoldfine)
 - 🌐 [Website](https://jonahdg.github.io)
+
+## $\color{#785ef0}{\textsf{Outreach}}$
+
+I am an organizer of [Astronomy on Tap - Sydney](https://astro-on-tap.sydney/)
+

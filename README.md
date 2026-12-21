@@ -1,11 +1,15 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:785ef0&height=180&section=header&text=Jonah%20Goldfine&fontColor=ffb000&fontSize=48&animation=fadeIn" alt="Header" width="100%" />
+<img src="./header.svg" alt="Hi, I'm Jonah Goldfine" width="100%" />
 
 <a href="https://github-stats-extended.vercel.app/api?username=JonahDG&rank_icon=percentile&show_icons=true&include_all_commits=true&theme=vision-friendly-dark">
 <img src="https://github-stats-extended.vercel.app/api?username=JonahDG&rank_icon=percentile&show_icons=true&include_all_commits=true&theme=vision-friendly-dark" alt="GitHub Stats" />
 </a>
 
-<img src="./bio.svg" alt="About Me" width="100%" />
-
 </div>
+
+## $\color{#785ef0}{\textsf{Bio}}$
+
+I am a PhD student in at **Macquarie University** working on high-angular resolution imaging using deep learning for protoplanetary disks with [$\color{#ffb000}{\underline{\textsf{Benjamin Pope}}}$](https://github.com/benjaminpope).
+Previously I worked with David W. Hogg and Adrian Price-Whelan at NYU and the Flatiron Institute on stellar variability.
+

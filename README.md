@@ -11,5 +11,5 @@
 ## $\color{#785ef0}{\textsf{Bio}}$
 
 I am a PhD student in at **Macquarie University** working on high-angular resolution imaging using deep learning for protoplanetary disks with [Benjamin Pope](https://github.com/benjaminpope).
-Previously I worked with David W. Hogg and Adrian Price-Whelan at NYU and the Flatiron Institute on stellar variability.
+Previously I worked with [David W. Hogg](https://github.com/davidwhogg) and [Adrian Price-Whelan](https://github.com/adrn) at NYU and the Flatiron Institute on stellar variability.
 

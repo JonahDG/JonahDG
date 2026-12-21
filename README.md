@@ -2,11 +2,14 @@
 
 <img src="./header.svg" alt="Hi, I'm Jonah Goldfine" width="100%" />
 
-<a href="https://github-stats-extended.vercel.app/api?username=JonahDG&rank_icon=percentile&show_icons=true&include_all_commits=true&theme=vision-friendly-dark">
+### $\color{#785ef0}{\textsf{Imaging Science | Astrostatistics | Protoplanetary Disks}}$
+
+<!-- <a href="https://github-stats-extended.vercel.app/api?username=JonahDG&rank_icon=percentile&show_icons=true&include_all_commits=true&theme=vision-friendly-dark">
 <img src="https://github-stats-extended.vercel.app/api?username=JonahDG&rank_icon=percentile&show_icons=true&include_all_commits=true&theme=vision-friendly-dark" alt="GitHub Stats" />
-</a>
+</a> -->
 
 </div>
+
 
 ## $\color{#785ef0}{\textsf{Bio}}$
 

@@ -1,0 +1,1 @@
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=JonahDG&layout=donut-vertical&langs_count=4&hide_values=true&theme=monokai)](https://github-stats-extended.vercel.app/api/top-langs?username=JonahDG&layout=donut-vertical&langs_count=4&hide_values=true&theme=monokai)

@@ -8,6 +8,9 @@
 <img src="https://github-stats-extended.vercel.app/api?username=JonahDG&rank_icon=percentile&show_icons=true&include_all_commits=true&theme=vision-friendly-dark" alt="GitHub Stats" />
 </a> -->
 
+<a href="https://github-stats-extended.vercel.app/api/top-langs?username=JonahDG&layout=donut&langs_count=7&hide_values=true&theme=vision-friendly-dark">
+<img src="https://github-stats-extended.vercel.app/api/top-langs?username=JonahDG&layout=donut&langs_count=7&hide_values=true&theme=vision-friendly-dark" alt="GitHub Stats" />
+</a>
 </div>
 
 
